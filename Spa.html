@@ -1,0 +1,224 @@
+<html>
+<head>
+<title> Orchid Spa </title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap">
+<style>
+body{
+   font-family: Arial, sans-serif;
+   font-size: 18px;
+   text-align: center;
+   color: rgb(135,116,128);
+   margin: 20px 80px;
+    }
+.line{
+   font-family: Arial;
+   font-size: 18px;
+   font-weight: bold;
+   text-align: left;
+   color: rgb(135,116,128);
+    }  
+.left{
+   float:left;
+   }
+.logo{
+   float:center;
+   }
+.cover{
+   display: block;
+   overflow-x: auto;
+   height: 480px;
+   background-color:rgb(247,245,246);
+   margin: 20px 0px;
+   }
+.ex1{
+   display: block;
+   overflow-x: auto;
+   height: 200px;
+   background-color:white;
+   margin: 10px 0px;
+   }
+.title{
+   font-family: "Dela Gothic One", sans-serif;
+   font-weight: 500;
+   font-style: normal;
+   font-size: 40px;
+   color: rgb(21,21,21);
+     }
+.btn-popup {
+   background-color:rgb(135,116,128);
+   color: white;
+   padding: 10px 20px;
+   font-size: 16px;
+   margin-top: 20px;
+   border: none;
+   cursor: pointer;
+   border-radius: 8px;
+   transition: background-color 0.3s ease;
+   }
+button:hover {
+   background-color: rgb(97,97,97);
+   }
+.btn-close-popup {
+   background-color:rgb(135,116,128);
+   color: white;   
+   padding: 8px 20px;
+   font-size: 16px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+   transition: background-color 0.3s ease, color 0.3s ease;
+   }
+
+.overlay-container {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      }
+
+.popup-box {
+      background: #fff;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+      width: 320px;
+      text-align: center;
+      opacity: 0;
+      transform: scale(0.8);
+      animation: fadeInUp 0.5s ease-out forwards;
+       }
+.form-container {
+      display: flex;
+      flex-direction: column;
+      }
+
+.form-label {
+      margin-bottom: 5px;
+      font-size: 16px;
+      color: #444;
+      text-align: left;
+      }
+
+.form-input {
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      font-family: Arial,sans-serif;
+      color: rgb(119,119,119); 
+      width: 100%;
+      box-sizing: border-box;
+      }
+
+/* Keyframes for fadeInUp animation */
+ @keyframes fadeInUp {
+     from {
+         opacity: 0;
+         transform: translateY(20px);
+            }
+
+      to {
+         opacity: 1;
+         transform: translateY(0);
+            }
+        }
+
+/* Animation for popup */
+.overlay-container.show {
+        display: flex;
+        opacity: 1;
+        }
+
+/* Photo change */
+
+.slides {
+    transition: transform 0.5s ease-in-out;
+}
+
+
+</style>
+</head>
+
+<body>
+<img src="Logo.png" height="80px" width="250px" alt="Photo"> <br>
+
+<div class="cover">
+       <div class="slides">
+            <div class="slide"><img src="Pic1-N.png" height="480px" width="750px" alt="Photo" class="left"> </div>
+            <div class="slide"><img src="Pic1A.jpg" height="480px" width="750px" alt="Photo" class="left"></div>
+            <div class="slide"><img src="Pic1B.jpg" height="480px" width="750px" alt="Photo" class="left"></div>
+        </div>
+
+<p> <br><br> WELCOME </p> 
+<p class="title"> Relax, <br> Rejuvenate, <br> Unwind <br> </p>
+<p> Indulge in our luxurious spa treatments <br> and escape from everyday stress. </p> 
+
+<button class= "btn-popup" onclick="togglePopup()"> BOOK NOW </button>
+</div>
+<div id="popupOverlay" class="overlay-container">
+   <div class="popup-box">
+      <h2 style="color: rgb(135,116,128);"> Appointment </h2>
+        <form class="form-container">
+           <label class="form-label" for="name"> Name: </label>
+           <input class="form-input" type="text" placeholder="Enter Your Name" id="name" name="name" required>
+           <label class="form-label" for="tel"> Tel: </label>
+           <input class="form-input" type="text" placeholder="Enter Your Tel" id="tel" name="tel" required>
+           <label class="form-label" for="email">Email:</label>
+           <input class="form-input" type="email" placeholder="Enter Your Email" id="email" name="email" required>
+           <label class="form-label" for="Appointment date">Appointment date:</label>
+           <input class="form-input" type="datetime-local" id="Appointment date" name="Appointment date" required>
+           <button class="btn-close-popup" type="submit"> Send </button>
+         </form>
+        <button class="btn-close-popup" onclick="togglePopup()"> Close </button>
+   </div>
+</div>
+
+<p class="line"> ABOUT US </p>
+
+<div class="ex1">
+<img src="Pic2-N.png" height="200px" width="450px" alt="Photo" class="left">
+<p> <br> <b> Our Story </b> </p>
+<p> At Orchid, we believe in providing our clients with an exceptional <br>
+experience that leaves them feeling renewed, refreshed, and rejuvenated. <br>
+Our journey began with a passion for wellness and a desire to share it <br> with others.</p>
+</div>
+
+<script>
+    function togglePopup() {
+       const overlay = document.getElementById("popupOverlay");
+       overlay.classList.toggle("show");
+     }
+</script>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+    let slides = document.getElementsByClassName("slide");
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+    slideIndex++;
+    if (slideIndex > slides.length) {slideIndex = 1}
+    slides[slideIndex-1].style.display = "block";
+    setTimeout(showSlides, 3000); // Change image every 3 seconds
+}
+
+function changeSlide(n) {
+    slideIndex += n;
+    showSlides();
+}
+
+
+</script>
+</body>
+</html>
