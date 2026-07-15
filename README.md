@@ -11,7 +11,7 @@ Appointment booking form (name, email, phone, preferred date/time)
 Client-side validation using JavaScript
 Smooth transitions and animations for a calm browsing experience
 
-# Technologies Used
+# Technologies used
 HTML — structure and content
 CSS — styling, layout, animations
 JavaScript — form validation, interactive elements
@@ -26,5 +26,5 @@ JavaScript — form validation, interactive elements
 <img width="1349" height="628" alt="image" src="https://github.com/user-attachments/assets/e175fc4b-b002-4025-9c18-c5a7d3352617" />
 
 
-# How to Run
+# How to run
 No additional setup required. Download all photos and html file. Open Spa.html in any browser.
